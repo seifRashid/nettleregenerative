@@ -263,7 +263,7 @@ export default function OurFarmPage() {
       image: "/images/nursery.jpg",
       imageAlt: "Tree nursery supplying thousands of seedlings in Baolala",
       icon: FaTree,
-      stat: "3,500+",
+      stat: "350,000+",
       statLabel: "Seedlings Raised & Distributed",
     },
     {

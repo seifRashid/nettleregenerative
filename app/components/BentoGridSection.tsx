@@ -65,7 +65,7 @@ export function BentoGridSection() {
                   Total Capacity
                 </span>
                 <div className="text-3xl font-bold tracking-tight text-[#84C135]">
-                  <AnimatedCounter from={100} to={3500} suffix="+" duration={2} />
+                  <AnimatedCounter from={100} to={350000} suffix="+" duration={2} />
                 </div>
                 <span className="text-xs text-white/80 block">
                   Seedlings Distributed

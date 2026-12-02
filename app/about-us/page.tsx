@@ -190,7 +190,7 @@ export default function AboutUsPage() {
                   <div className="grid grid-cols-2 gap-4 pt-4 border-t border-neutral-200/80 w-full">
                     <div className="p-4 rounded-2xl bg-[#F7F9F6] border border-[#113B27]/10">
                       <div className="text-2xl sm:text-3xl font-bold font-mono text-[#113B27] tabular-nums">
-                        3,500+
+                        350,000+
                       </div>
                       <div className="text-xs text-[#52665B] mt-1 font-medium">
                         Trees & Seedlings Distributed
